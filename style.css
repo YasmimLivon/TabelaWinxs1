@@ -2,6 +2,9 @@ table{
     height: 350px;
     width: 700px;
     background-color: #E6E6E6;
+    border: black;
+    font-family: "Open Sans";
+    
 }
 
 #cabecalho{
@@ -10,4 +13,45 @@ table{
     height: 50px;
     border-color: black;
     color: #FFFFFF;
+    align-items: center;
 } 
+
+.acao{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    gap: 2px;
+}
+
+.acao button{
+    background-color: transparent;
+    border-color: transparent;
+    font-family: "Inter";
+    font-size: 15px;
+}
+
+#preco{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.produto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.estoque{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     padding-top: 15px;
+    padding-bottom: 15px;
+}
